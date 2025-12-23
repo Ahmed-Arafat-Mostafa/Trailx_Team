@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrailX - Find Your Career Path</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+        
+        .pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        .skill-tag {
+            transition: all 0.2s ease;
+        }
+        
+        .skill-tag:hover {
+            transform: scale(1.05);
+        }
+
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+
+        }
+        .wrapper{
+    height: 100vh;
+    display: grid;
+    align-items: center;    
+    justify-items: start;  
+    padding-left: 40px;    
+}
+
+
+.typing-demo{
+    width: 6ch;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid;
+    font-family: monospace;
+    font-size: 5em;
+    color: #ffffff;
+
+    animation:
+        typing 3s steps(22) infinite,
+        blink .6s step-end infinite;
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+}
+
+@keyframes typing{
+    0%{
+        width: 0;
+    }
+    40%{
+        width: 6ch;
+    }
+    60%{
+        width: 6ch;
+    }
+    100%{
+        width: 0;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color: transparent;
+    }
+}
+.hero{
+    position: relative;   
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 40px;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.typing-demo{
+    font-family: monospace;
+    font-size: 5em;
+    color: white;
+
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid white;
+
+    width: 6ch;
+    
+}
+
+.sub-text{
+    margin-top: 8px;
+    font-size: 1.4em;
+    color: #cbd5e1;
+    letter-spacing: 4px;
+    opacity: 0.85;
+    cursor: pointer;
+        display: inline-block;
+    margin-top: 20px;
+
+    padding: 12px 32px;
+    font-size: 1.1em;
+    letter-spacing: 3px;
+    text-decoration: none;
+
+    color: #e5e7eb;
+    background: transparent;
+
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 0 2px rgba(255,255,255,0.08),
+        0 0 15px rgba(255,255,255,0.15);
+
+    transition: all 0.3s ease;
+}
+.sub-text:hover{
+        color: white;
+    border-color: white;
+
+    box-shadow:
+        0 0 0 2px rgba(255,255,255,0.2),
+        0 0 25px rgba(255,255,255,0.35);
+
+    transform: translateY(-2px)
+}
+
+
+
+
+
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full" style="background: linear-gradient(20deg,rgb(19, 19, 64));">
+  <div class="w-full h-full overflow-auto"><!-- Navigation -->
+   <nav class="w-full border-b border-gray-800 fixed top-0 left-0 z-50" style="background-color: rgba(#0d224e); ">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+     <div class="flex justify-between items-center">
+      <h1 id="site-title" class="text-3xl font-bold gradient-text">TrailX</h1>
+      <div class="flex gap-6"><a href="#about" class="text-gray-300 hover:text-white transition">About</a> <a href="#tracks" class="text-gray-300 hover:text-white transition">Tracks</a> <a href="#team" class="text-gray-300 hover:text-white transition">Team</a> <a href="#contact" class="text-gray-300 hover:text-white transition">Contact</a>
+        
+      </div>
+      
+     </div>
+     
+     
+    </div>
+    
+    
+   </nav><!-- Hero Section -->
+   <div class="hero">
+    <img src="C:\Users\Moustafa Arafat\Downloads\vue-de-face-d-une-jeune-femme-jouant-au-vr-sur-un-mur-sombre.jpg" alt="Hero Image">
+
+<div class="hero-text">
+    <span class="typing-demo">TrailX</span>
+    <a href="#contact" class="sub-text">Discover</a>
+    
+</div>
+
+
+   
+
+        
+    
+   
+
+
+
+    
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="w-full py-20 px-6" style="background-color: rgba(173, 170, 170, 0.02);">
+    <div class="max-w-7xl mx-auto">
+     <h3 id="about-title" class="text-4xl font-bold text-white mb-8 text-center">What is TrailX?</h3>
+     <div class="bg-gray-900 rounded-2xl p-10 border border-gray-800 mb-12">
+      <p class="text-gray-300 text-lg leading-relaxed mb-6">TrailX is an intelligent application that helps you discover your ideal career path by analyzing your unique profile including skills, personality traits, learning pace, languages, interests, and academic level.</p>
+      <p class="text-gray-300 text-lg leading-relaxed">We provide a complete roadmap from choosing your specialization to landing your first job, with personalized course recommendations, certification guidance, job opportunities, and automatic CV generation.</p>
+     </div><!-- Vision -->
+     <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl p-10 border border-gray-700 mb-16">
+      <h4 id="vision-title" class="text-3xl font-bold text-white mb-6">Our Vision</h4>
+      <p class="text-gray-300 text-lg leading-relaxed">To become the first AI-powered academic and career advisor in the Arab world, helping millions of students build clear pathways aligned with their true abilities, and leading a new generation of graduates capable of competing globally.</p>
+     </div><!-- Goals Grid -->
+     <div class="grid md:grid-cols-2 gap-6 mb-16">
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        🎯
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Save students from wrong choices</h5>
+       <p class="text-gray-400">Transform confusion into a clear, actionable plan</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        💼
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Prepare for job market</h5>
+       <p class="text-gray-400">Not just study, but real career preparation</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        ⚡
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Reduce research time</h5>
+       <p class="text-gray-400">Get accurate recommendations instantly</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        🚀
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Build professional identity</h5>
+       <p class="text-gray-400">Create your unique professional brand</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Global Standards Section -->
+   <section class="w-full py-20 px-6" style="background-color: rgba(255, 255, 255, 0.02);">
+    <div class="max-w-7xl mx-auto">
+     <h3 class="text-4xl font-bold text-white mb-4 text-center">World-Class Assessment Standards</h3>
+     <p class="text-gray-400 text-center mb-12 text-lg">We follow international standards to evaluate your profile accurately</p>
+     <div class="grid md:grid-cols-2 gap-8 mb-12"><!-- Cambridge English Test -->
+      <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl p-10 border border-blue-900/30 card-hover">
+       <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center text-4xl mb-6">
+        🎓
+       </div>
+       <h4 class="text-3xl font-bold text-white mb-4">Cambridge English Assessment</h4>
+       <p class="text-gray-300 text-lg mb-6 leading-relaxed">Take an accredited English proficiency test from the University of Cambridge to accurately determine your language level according to the CEFR framework (A1 to C2).</p>
+       <div class="bg-gray-800/50 rounded-xl p-6 mb-6">
+        <h5 class="text-white font-bold mb-4 text-xl">What you'll get:</h5>
+        <ul class="space-y-3 text-gray-300">
+         <li class="flex items-start"><span class="text-blue-400 mr-3 text-xl">✓</span> <span>Precise assessment of Reading, Writing, Listening, and Speaking skills</span></li>
+         <li class="flex items-start"><span class="text-blue-400 mr-3 text-xl">✓</span> <span>Official certificate recognized by universities and employers worldwide</span></li>
+         <li class="flex items-start"><span class="text-blue-400 mr-3 text-xl">✓</span> <span>Personalized improvement plan to reach your target level</span></li>
+         <li class="flex items-start"><span class="text-blue-400 mr-3 text-xl">✓</span> <span>Recommended courses and resources tailored to your current level</span></li>
+        </ul>
+       </div>
+       <div class="flex items-center justify-between bg-blue-900/20 rounded-lg p-4"><span class="text-gray-400">Powered by:</span> <span class="text-white font-bold text-lg">University of Cambridge</span>
+       </div>
+      </div><!-- Personality Test -->
+      <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl p-10 border border-purple-900/30 card-hover">
+       <div class="w-20 h-20 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center text-4xl mb-6">
+        🧠
+       </div>
+       <h4 class="text-3xl font-bold text-white mb-4">Advanced Personality Assessment</h4>
+       <p class="text-gray-300 text-lg mb-6 leading-relaxed">Comprehensive personality test based on the Big Five model (OCEAN) and career aptitude analysis to match you with the perfect career path.</p>
+       <div class="bg-gray-800/50 rounded-xl p-6 mb-6">
+        <h5 class="text-white font-bold mb-4 text-xl">Assessment includes:</h5>
+        <ul class="space-y-3 text-gray-300">
+         <li class="flex items-start"><span class="text-purple-400 mr-3 text-xl">✓</span> <span>Big Five personality traits analysis (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism)</span></li>
+         <li class="flex items-start"><span class="text-purple-400 mr-3 text-xl">✓</span> <span>Career aptitude matching based on psychological profile</span></li>
+         <li class="flex items-start"><span class="text-purple-400 mr-3 text-xl">✓</span> <span>Work style preferences and learning pace evaluation</span></li>
+         <li class="flex items-start"><span class="text-purple-400 mr-3 text-xl">✓</span> <span>Detailed report with strengths and development areas</span></li>
+        </ul>
+       </div>
+       <div class="flex items-center justify-between bg-purple-900/20 rounded-lg p-4"><span class="text-gray-400">Based on:</span> <span class="text-white font-bold text-lg">International Psychology Standards</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Services Section -->
+   <section class="w-full py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+     <h3 class="text-4xl font-bold text-white mb-4 text-center">Our Services</h3>
+     <p class="text-gray-400 text-center mb-12 text-lg">Everything you need for a successful career journey</p>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        🎯
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">AI Career Matching</h5>
+       <p class="text-gray-400">Advanced AI analyzes your skills, personality, and interests to recommend the perfect career path aligned with your profile</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        📚
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Personalized Learning Roadmap</h5>
+       <p class="text-gray-400">Step-by-step learning plan with curated courses, certifications, and resources tailored to your pace and level</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        📜
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Certification Guidance</h5>
+       <p class="text-gray-400">Recommendations for industry-recognized certifications that boost your employability and professional credibility</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        💼
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Job Opportunities</h5>
+       <p class="text-gray-400">Access to relevant job openings matched with your skills and career goals from leading companies</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        📄
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Automatic CV Generation</h5>
+       <p class="text-gray-400">Professional CV builder that creates ATS-optimized resumes highlighting your skills and achievements</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        📈
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Progress Tracking</h5>
+       <p class="text-gray-400">Monitor your learning journey with detailed analytics and milestone tracking to stay on target</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        🌍
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">English Level Assessment</h5>
+       <p class="text-gray-400">Cambridge-accredited English test with personalized improvement plans to enhance your language skills</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        🧠
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Personality Analysis</h5>
+       <p class="text-gray-400">In-depth personality assessment to understand your work style, strengths, and ideal career environment</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 card-hover">
+       <div class="text-4xl mb-4">
+        🎓
+       </div>
+       <h5 class="text-xl font-bold text-white mb-3">Academic Guidance</h5>
+       <p class="text-gray-400">Expert advice on specialization choices, university programs, and academic pathways for your career goals</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Partners Section -->
+   <section class="w-full py-20 px-6" style="background-color: rgba(255, 255, 255, 0.02);">
+    <div class="max-w-7xl mx-auto">
+     <h3 class="text-4xl font-bold text-white mb-4 text-center">Our Partners</h3>
+     <p class="text-gray-400 text-center mb-12 text-lg">Collaborating with world-class organizations</p>
+     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mb-12"><!-- Cambridge -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+         🎓
+        </div>
+        <p class="text-white font-bold text-sm">University of Cambridge</p>
+       </div>
+      </div><!-- Google -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="48" height="48" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>
+    
+        </div>
+        <p class="text-white font-bold text-sm">Google</p>
+       </div>
+      </div><!-- Microsoft -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="48" height="48" src="https://img.icons8.com/color/48/microsoft.png" alt="microsoft"/>
+        </div>
+        <p class="text-white font-bold text-sm">Microsoft</p>
+       </div>
+      </div><!-- Amazon -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="48" height="48" src="https://img.icons8.com/color/48/amazon.png" alt="amazon"/>
+    
+        </div>
+        <p class="text-white font-bold text-sm">Amazon</p>
+       </div>
+      </div><!-- Meta -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="48" height="48" src="https://img.icons8.com/fluency/48/meta.png" alt="meta"/>
+         
+        </div>
+        <p class="text-white font-bold text-sm">Meta</p>
+       </div>
+      </div><!-- Apple -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="70" height="70" src="https://img.icons8.com/ios/50/mac-os--v1.png" alt="mac-os--v1"/>
+        
+        </div>
+        <p class="text-white font-bold text-sm">Apple</p>
+       </div>
+      </div><!-- LinkedIn -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+         
+        </div>
+        <img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/>
+        <p class="text-white font-bold text-sm">LinkedIn</p>
+        
+
+       </div>
+      </div><!-- IBM -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="64" height="64" src="https://img.icons8.com/nolan/64/ibm.png" alt="ibm"/>
+         
+        </div>
+        <p class="text-white font-bold text-sm">IBM</p>
+       </div>
+      </div><!-- Tesla -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="48" height="48" src="https://img.icons8.com/color/48/tesla-logo.png" alt="tesla-logo"/>
+         
+        </div>
+        <p class="text-white font-bold text-sm">Tesla</p>
+       </div>
+      </div><!-- Oracle -->
+      <div class="bg-gray-900 rounded-xl p-8 border border-gray-800 flex items-center justify-center card-hover aspect-square">
+       <div class="text-center">
+        <div class="text-5xl mb-3">
+            <img width="70" height="70" src="https://img.icons8.com/color/48/oracle-logo.png" alt="oracle-logo"/>
+         
+        </div>
+        <p class="text-white font-bold text-sm">Oracle</p>
+       </div>
+      </div>
+     </div>
+     <div class="bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 rounded-2xl p-10 border border-gray-700 text-center">
+      <h4 class="text-2xl font-bold text-white mb-4">Building Global Partnerships</h4>
+      <p class="text-gray-300 text-lg max-w-3xl mx-auto">We collaborate with leading universities, tech giants, and professional networks to ensure our students receive world-class education, recognized certifications, and direct access to career opportunities.</p>
+     </div>
+    </div>
+   </section><!-- Career Tracks Section -->
+   <section id="tracks" class="w-full py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+     <h3 class="text-4xl font-bold text-white mb-4 text-center">Career Tracks We Support</h3>
+     <p class="text-gray-400 text-center mb-12 text-lg">Explore the specializations and skills needed for each path</p>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Software Development -->
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 card-hover">
+       <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-xl flex items-center justify-center text-3xl mb-6">
+        💻
+       </div>
+       <h4 class="text-2xl font-bold text-white mb-3">Software Development</h4>
+       <p class="text-gray-400 mb-6">Build applications and systems that power the digital world</p>
+       <div class="space-y-3">
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Python</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Versatile programming language - Perfect for web backends, automation, data analysis, and scripting</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Java</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Enterprise-level language - Used in large-scale systems, Android apps, and banking applications</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">JavaScript</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Language of the web - Essential for creating interactive websites and modern web applications</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">React</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Frontend framework by Facebook - Build fast, scalable user interfaces for web applications</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">NodeJS</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Backend JavaScript runtime - Create fast APIs and servers using JavaScript</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">SQL</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Database query language - Manage and retrieve data from databases efficiently</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Git</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Version control system - Track code changes and collaborate with teams effectively</p>
+        </div>
+       </div>
+      </div><!-- AI & Machine Learning -->
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 card-hover">
+       <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-500 rounded-xl flex items-center justify-center text-3xl mb-6">
+        🤖
+       </div>
+       <h4 class="text-2xl font-bold text-white mb-3">AI &amp; Machine Learning</h4>
+       <p class="text-gray-400 mb-6">Create intelligent systems that learn and adapt</p>
+       <div class="space-y-3">
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Python</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Core AI language - The foundation for all AI and machine learning development</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">TensorFlow</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Google's ML framework - Build and deploy deep learning models for production</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">PyTorch</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Facebook's ML framework - Flexible and intuitive for research and neural networks</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Scikit-learn</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Classical ML library - Quick implementation of traditional machine learning algorithms</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Pandas &amp; NumPy</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Data manipulation tools - Clean, process, and analyze large datasets efficiently</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Computer Vision</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Image processing AI - Enable machines to understand and analyze visual content</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">NLP</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Natural Language Processing - Make machines understand and generate human language</p>
+        </div>
+       </div>
+      </div><!-- Cybersecurity -->
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 card-hover">
+       <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-orange-500 rounded-xl flex items-center justify-center text-3xl mb-6">
+        🔒
+       </div>
+       <h4 class="text-2xl font-bold text-white mb-3">Cybersecurity</h4>
+       <p class="text-gray-400 mb-6">Protect systems and data from digital threats</p>
+       <div class="space-y-3">
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Linux</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Core security OS - Essential for penetration testing and security operations</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Networking (TCP/IP)</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Network protocols - Understand how data flows to identify vulnerabilities</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Python Scripting</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Security automation - Write custom security tools and automate attack/defense</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Wireshark</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Network analyzer - Capture and analyze network traffic to detect threats</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Metasploit</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Penetration testing framework - Test system vulnerabilities ethically</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Burp Suite</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Web security testing - Find and exploit web application vulnerabilities</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Cryptography</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Encryption science - Secure data through advanced encryption techniques</p>
+        </div>
+       </div>
+      </div><!-- Energy Engineering -->
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 card-hover">
+       <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-xl flex items-center justify-center text-3xl mb-6">
+        ⚡
+       </div>
+       <h4 class="text-2xl font-bold text-white mb-3">Energy Engineering</h4>
+       <p class="text-gray-400 mb-6">Design sustainable energy solutions for the future</p>
+       <div class="space-y-3">
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">AutoCAD</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Technical drawing software - Design electrical layouts and energy system blueprints</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">MATLAB</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Engineering computation - Simulate and analyze power systems and energy flows</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">SCADA</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Supervisory control - Monitor and control industrial energy systems remotely</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Solar PV Systems</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Solar energy design - Plan and implement photovoltaic solar power installations</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Wind Turbines</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Wind energy systems - Design and maintain wind power generation systems</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">PVSyst</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Solar simulation software - Calculate solar system performance and energy yield</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Power Systems Analysis</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Grid analysis - Evaluate and optimize electrical power distribution networks</p>
+        </div>
+       </div>
+      </div><!-- Embedded Systems -->
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 card-hover">
+       <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-blue-500 rounded-xl flex items-center justify-center text-3xl mb-6">
+        🔧
+       </div>
+       <h4 class="text-2xl font-bold text-white mb-3">Embedded Systems</h4>
+       <p class="text-gray-400 mb-6">Program hardware devices and IoT solutions</p>
+       <div class="space-y-3">
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">C/C++</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Low-level programming - Direct hardware control with high performance and efficiency</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Embedded C</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Microcontroller programming - Write code specifically for embedded hardware systems</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Microcontrollers (AVR/ARM)</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Hardware platforms - Program Arduino, STM32, and other microcontroller boards</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">RTOS</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Real-Time Operating Systems - Manage time-critical embedded applications</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">PCB Design (Altium)</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Circuit board design - Create custom electronic circuit boards from scratch</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">VHDL/Verilog</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Hardware description languages - Design and simulate digital circuits and FPGAs</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">IoT &amp; Sensors</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Connected devices - Build smart devices that communicate over the internet</p>
+        </div>
+       </div>
+      </div><!-- Graphic Design -->
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 card-hover">
+       <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-xl flex items-center justify-center text-3xl mb-6">
+        🎨
+       </div>
+       <h4 class="text-2xl font-bold text-white mb-3">Graphic Design</h4>
+       <p class="text-gray-400 mb-6">Create stunning visual content and brand experiences</p>
+       <div class="space-y-3">
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Photoshop</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Photo editing master - Edit images, create digital art, and design marketing materials</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Illustrator</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Vector graphics tool - Create logos, icons, and scalable illustrations professionally</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">InDesign</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Layout design - Create magazines, brochures, and multi-page publications</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Figma</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">UI/UX design platform - Design websites and mobile apps collaboratively</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Adobe XD</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Prototyping tool - Create interactive mockups and user interface designs</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Blender</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">3D graphics software - Create 3D models, animations, and visual effects</p>
+        </div>
+        <div class="bg-gray-800 rounded-lg p-3 skill-tag cursor-pointer" onclick="this.querySelector('.skill-desc').classList.toggle('hidden')">
+         <div class="flex justify-between items-center"><span class="text-gray-200 font-semibold">Color Theory &amp; Branding</span> <span class="text-gray-500 text-xs">▼</span>
+         </div>
+         <p class="text-gray-400 text-sm mt-2 skill-desc hidden">Design fundamentals - Understand color psychology and build cohesive brand identities</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Team Section -->
+   <section id="team" class="w-full py-20 px-6" style="background-color: rgba(255, 255, 255, 0.02);">
+    <div class="max-w-7xl mx-auto">
+     <h3 id="team-title" class="text-4xl font-bold text-white mb-4 text-center">Meet Our Team</h3>
+     <p class="text-gray-400 text-center mb-12 text-lg">The passionate people behind TrailX</p>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Ahmed-Arafat</h4>
+       <p class="text-gray-400 mb-4">CEO</p>
+       <p class="text-gray-500 text-sm">Leading the vision and strategy</p>
+      </div>
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Ahmed El-sayed</h4>
+       <p class="text-gray-400 mb-4">GUI-Development</p>
+       <p class="text-gray-500 text-sm">Building the GUI engine</p>
+      </div>
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Reem Adel</h4>
+       <p class="text-gray-400 mb-4">Data collection</p>
+       <p class="text-gray-500 text-sm">Crafting the user experience</p>
+      </div>
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-orange-500 to-red-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Farah Abdullah</h4>
+       <p class="text-gray-400 mb-4">Data collection</p>
+       <p class="text-gray-500 text-sm">Curating learning paths</p>
+      </div>
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Shahd Rabie</h4>
+       <p class="text-gray-400 mb-4">Data collection</p>
+       <p class="text-gray-500 text-sm">Growing our community</p>
+      </div>
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-teal-500 to-cyan-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Maryam Ahmed</h4>
+       <p class="text-gray-400 mb-4">Coding & implementation</p>
+       <p class="text-gray-500 text-sm">Shaping the roadmap</p>
+      </div>
+      <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800 text-center card-hover">
+       <div class="w-24 h-24 bg-gradient-to-br from-rose-500 to-red-500 rounded-full mx-auto mb-6 flex items-center justify-center text-4xl">
+        👤
+       </div>
+       <h4 class="text-xl font-bold text-white mb-2">Logina Mohamed</h4>
+       <p class="text-gray-400 mb-4">Coding & implementation</p>
+       <p class="text-gray-500 text-sm">Guiding students to success</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="w-full py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+     <h3 class="text-4xl font-bold text-white mb-4 text-center">Get In Touch</h3>
+     <p class="text-gray-400 text-center mb-12 text-lg">We're here to help you build your professional future</p>
+     <div class="bg-gray-900 rounded-2xl p-10 border border-gray-800">
+      <form class="space-y-6" onsubmit="event.preventDefault(); handleSubmit();">
+       <div><label for="name" class="block text-gray-300 mb-2 font-semibold">Name</label> <input type="text" id="name" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-gray-500 transition" placeholder="Enter your name">
+       </div>
+       <div><label for="email" class="block text-gray-300 mb-2 font-semibold">Email</label> <input type="email" id="email" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-gray-500 transition" placeholder="your@email.com">
+       </div>
+       <div><label for="phone" class="block text-gray-300 mb-2 font-semibold">Phone Number</label> <input type="tel" id="phone" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-gray-500 transition" placeholder="+20 123 456 7890">
+       </div>
+       <div><label for="message" class="block text-gray-300 mb-2 font-semibold">Your Message</label> <textarea id="message" required rows="5" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-gray-500 transition resize-none" placeholder="How can we help you?"></textarea>
+       </div><button type="submit" class="w-full px-8 py-4 text-lg font-semibold rounded-lg transition-all duration-300" style="background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%); color: #0a0a0a;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'"> Send Message </button>
+       <div id="success-message" class="hidden bg-green-900/30 border border-green-700 rounded-lg p-4 text-green-300 text-center">
+        ✓ Your message has been sent successfully! We'll contact you soon
+       </div>
+      </form>
+      <div class="mt-10 pt-8 border-t border-gray-800 grid md:grid-cols-3 gap-6 text-center">
+       <div>
+        <div class="text-3xl mb-3">
+         📧
+        </div>
+        <p class="text-gray-400 text-sm">Email</p>
+        <p class="text-white font-semibold">info@trailx.com</p>
+       </div>
+       <div>
+        <div class="text-3xl mb-3">
+         📱
+        </div>
+        <p class="text-gray-400 text-sm">Phone</p>
+        <p class="text-white font-semibold">+20 123 456 7890</p>
+       </div>
+       <div>
+        <div class="text-3xl mb-3">
+         📍
+        </div>
+        <p class="text-gray-400 text-sm">Location</p>
+        <p class="text-white font-semibold">Cairo, Egypt</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="w-full py-12 px-6 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto text-center">
+     <h2 class="text-3xl font-bold gradient-text mb-4">TrailX</h2>
+     <p class="text-gray-400 mb-8">Your AI-powered career guide</p>
+     <p class="text-gray-600 text-sm">© 2025 TrailX. All rights reserved.</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+        const defaultConfig = {
+            site_title: "TrailX",
+            hero_title: "Find Your Perfect Career Path",
+            hero_subtitle: "AI-powered guidance to match your skills, personality, and passion with the right career track",
+            about_title: "What is TrailX?",
+            vision_title: "Our Vision",
+            team_title: "Meet Our Team"
+        };
+
+        async function onConfigChange(config) {
+            document.getElementById('site-title').textContent = config.site_title || defaultConfig.site_title;
+            document.getElementById('hero-title').textContent = config.hero_title || defaultConfig.hero_title;
+            document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+            document.getElementById('about-title').textContent = config.about_title || defaultConfig.about_title;
+            document.getElementById('vision-title').textContent = config.vision_title || defaultConfig.vision_title;
+            document.getElementById('team-title').textContent = config.team_title || defaultConfig.team_title;
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [],
+                borderables: [],
+                fontEditable: undefined,
+                fontSizeable: undefined
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["site_title", config.site_title || defaultConfig.site_title],
+                ["hero_title", config.hero_title || defaultConfig.hero_title],
+                ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+                ["about_title", config.about_title || defaultConfig.about_title],
+                ["vision_title", config.vision_title || defaultConfig.vision_title],
+                ["team_title", config.team_title || defaultConfig.team_title]
+            ]);
+        }
+
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Handle form submission
+        function handleSubmit() {
+            const form = document.querySelector('form');
+            const successMessage = document.getElementById('success-message');
+            
+            // Show success message
+            successMessage.classList.remove('hidden');
+            
+            // Reset form
+            form.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9abf5b600183e191',t:'MTc2NTM5NzEyNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
